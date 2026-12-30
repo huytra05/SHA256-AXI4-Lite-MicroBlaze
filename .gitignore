@@ -1,0 +1,13 @@
+/build/
+/.Xil/
+/.vitis/
+/workspace/
+*.jou
+*.wdb
+*.str
+*.log
+!results/*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

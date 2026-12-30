@@ -1,0 +1,18 @@
+XilinxAXIVIP: Found at Path: tb_sha_axi_vip.dut.axi_vip_0.inst
+WARNING: 205 ns tb_sha_axi_vip.dut.axi_vip_0.inst.IF.AWREADY_one_cycle_chk : XILINX_AWREADY_RESET: AWREADY must be low for the first clock edge that ARESETn goes high--PG101 XILINX_AWREADY_RESET. To downgrade, use <hierarchy_path to VIP>.IF.clr_xilinx_slave_ready_check().
+WARNING: 205 ns tb_sha_axi_vip.dut.axi_vip_0.inst.IF.WREADY_one_cycle_chk : XILINX_WREADY_RESET: WREADY must be low for the first clock edge that ARESETn goes high--PG101 XILINX_WREADY_RESET. To downgrade, use <hierarchy_path to VIP>.IF.clr_xilinx_slave_ready_check().
+WARNING: 205 ns tb_sha_axi_vip.dut.axi_vip_0.inst.IF.ARREADY_one_cycle_chk : XILINX_ARREADY_RESET: ARREADY must be low for the first clock edge that ARESETn goes high--PG101 XILINX_ARREADY_RESET. To downgrade, use <hierarchy_path to VIP>.IF.clr_xilinx_slave_ready_check().
+IP_TAG = 00000000 (53484102 for the tagged wrapper)
+PASS register map: 16 BLOCK words, reset and read-only STATUS/HASH
+message=3 bytes, block=1/1, CTRL=01
+PASS 3 bytes / 1 blocks, digest=ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+message=56 bytes, block=1/2, CTRL=05
+message=56 bytes, block=2/2, CTRL=02
+PASS 56 bytes / 2 blocks, digest=248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1
+message=128 bytes, block=1/3, CTRL=05
+message=128 bytes, block=2/3, CTRL=06
+message=128 bytes, block=3/3, CTRL=02
+PASS 128 bytes / 3 blocks, digest=6836cf13bac400e9105071cd6af47084dfacad4e5e302c94bfed24e013afb73e
+AXI VIP REGISTER TEST PASS
+Executing Axi4 End Of Simulation checks
+$finish called at time : 17515 ns : File "tb/tb_sha_axi_vip.sv" Line 146

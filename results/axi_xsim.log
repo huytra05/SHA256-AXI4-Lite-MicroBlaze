@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+PASS length=3 blocks=1 digest=ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+PASS length=0 blocks=1 digest=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+PASS length=55 blocks=1 digest=9f4390f8d30c2dd92ec9f095b65e2b9ae9b0a925a5258e241c9f1e910f734318
+PASS length=56 blocks=2 digest=248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1
+PASS length=64 blocks=2 digest=ffe054fe7ae0cb6dc65c3af9b61d5209f439851db43d0ba5997337df154668eb
+PASS length=128 blocks=3 digest=6836cf13bac400e9105071cd6af47084dfacad4e5e302c94bfed24e013afb73e
+PASS length=3 blocks=1 digest=ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+ALL PASS
+$finish called at time : 24750 ns : File "tb/tb_sha_lite_multiblock.sv" Line 157

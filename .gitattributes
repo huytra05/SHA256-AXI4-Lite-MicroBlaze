@@ -1,0 +1,12 @@
+* text=auto eol=lf
+rtl/** -text
+release/** -text
+vivado/bd/** -text
+tb/** -text
+sw/** -text
+vitis/lscript.ld -text
+*.bit binary
+*.xsa binary
+*.elf binary
+*.pdf binary
+*.webp binary
